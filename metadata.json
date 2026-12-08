@@ -1,0 +1,6 @@
+{
+  "name": "Mini Issue Tracker",
+  "description": "Production-grade Mini Issue Tracker built with OOP N-Tier architecture, Mongoose repositories, and HTTP-only cookie authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
